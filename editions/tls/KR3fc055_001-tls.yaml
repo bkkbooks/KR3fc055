@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc055/tls/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 補修宋占天術
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc055.xml
+hash: sha256:7df7915357fc3bf3bfd00ff476bca719b303559ef13b4d276ce5f61534637337

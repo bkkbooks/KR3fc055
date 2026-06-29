@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc055/tls/v1/juan/16
+seq: 16
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 大雪十一月節兌上六鶡鳥不鳴虎始交荔挺出侯未濟外大夫蹇卿頤求中氣去經朔置天正冬至閏餘以月閏纍加之滿統法約之為日不盡為餘即各得每月中氣去經朔日及餘其閏餘滿閏限者為月內有閏也仍定其朔內無中氣者為閏月求卦候去經朔以卦侯策纍加減中氣去經朔日及餘中氣前減中氣後加即各得卦候去經朔日及餘求發斂加時置所求小餘以辰法除之為辰數不滿進一位滿刻法為刻不滿為餘其辰數命子正算外即各得所求加時辰刻及分步日躔已下闕步月離步晷漏步交會步五星宋占天術畢
+  hash: sha256:34fa1fed44c8e23aa7f6cdbc0fa49e3e42fefe7e5d8caed9a7bc3d838bb079b8
+metadata:
+  title: 補修宋占天術
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc055.xml
+hash: sha256:cae3a7f2b745bccbefb54c80283b4ddba2591dfb31a0be058f36bbf2d61a3858
